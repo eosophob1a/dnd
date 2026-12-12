@@ -380,6 +380,12 @@ select
     'Artificer, Cleric, Paladin, Sorcerer, Wizard' as Class,
     'Buff' as Properties;
 select
+    '[Sound Veil](#sound-veil)' as Spell,
+    '2nd' as Level,
+    'Illusion' as School,
+    'Bard, Cleric, Ranger, Wizard' as Class,
+    'Utlity, Stealth, Ritual' as Properties;
+select
     '[Spirit of the Bear](#spirit-of-the-bear)' as Spell,
     '2nd' as Level,
     'Transmutation' as School,
@@ -416,6 +422,12 @@ select
     'Ranger' as Class,
     'Buff' as Properties;
 /*Properties are damage, penalty, utility, stealth, buff, ritual, teleport, mask, heal, AOE*/
+select
+    '[Arcane Interference](#arcane-interference)' as Spell,
+    '3rd' as Level,
+    'Abjuration' as School,
+    'Artificer, Wizard' as Class,
+    'Utility, Stealth' as Properties;
 select
     '[Arrow Mind](#arrow-mind)' as Spell,
     '3rd' as Level,
@@ -2126,6 +2138,34 @@ If the shield of the target travels more than 60 feet from you, the shield falls
 
 select
     'text' as component,
+    'sound-veil' as id,
+    TRUE as center,
+    'Sound Veil' as title;
+
+select
+    'text' as component,
+    TRUE as article,
+    '
+|                   | 2nd Level Spell (Ritual) |
+| -----------------:|:------------------------- |
+| **School:**       | &nbsp; Illusion |
+| **Time:**         | &nbsp; 1 Action |
+| **Range:**        | &nbsp; 120 feet |
+| **Components:**   | &nbsp; V, S |
+| **Duration:**     | &nbsp; Concentration, up to 10 minutes |
+| **Classes:**      | &nbsp; Bard, Cleric, Ranger, Wizard |
+
+You weave an auditory illusion in a 20-foot-radius sphere centered on a fixed point within range. For the duration, sounds that originate 
+inside the sphere are audible only to creatures inside it. Creatures inside the sphere can also hear sounds from outside it.
+
+A party inside the sphere can talk at full volume and hear a guard approaching. The guard has to enter the sphere to hear their 
+conversation.
+
+[Return to Top](#top)
+' as contents_md;
+
+select
+    'text' as component,
     'spirit-of-the-bear' as id,
     TRUE as center,
     'Spirit of the Bear' as title;
@@ -2280,24 +2320,29 @@ select 'divider' as component;
 
 select
     'text' as component,
-    'arrow-mind' as id,
+    'arcane-interference' as id,
     TRUE as center,
-    'Arrow Mind' as title;
+    'Arcane Interference' as title;
+
 select
     'text' as component,
     TRUE as article,
     '
-|  | 3rd Level Spell |
-| -----------------:|:--- |
-| **School:**       | &nbsp; Divination |
-| **Time:**         | &nbsp; 1 Bonus Action |
-| **Range:**        | &nbsp; Self |
-| **Components:**   | &nbsp; V |
-| **Duration:**     | &nbsp; Concentration, up to 10 minutes |
-| **Classes:**      | &nbsp; Artificer, Bard, Eldritch Knight, Ranger |
+|                   | 3rd Level Spell |
+| -----------------:|:---------------- |
+| **School:**       | &nbsp; Abjuration |
+| **Time:**         | &nbsp; 1 Minute |
+| **Range:**        | &nbsp; 60 feet |
+| **Components:**   | &nbsp; V, S, M (powdered sapphire worth at least 25 gp, which the spell consumes) |
+| **Duration:**     | &nbsp; 8 hours |
+| **Classes:**      | &nbsp; Artificer, Wizard |
 
-Your reflexes sharpen to a superhuman level. Whenever a creature moves into or out of the first range increment of your currently wielded 
-ranged weapon, you may use your reaction to make an attack of opportunity against that creature.
+You flood a 30-foot-radius sphere centered on a fixed point within range with overlapping auras of abjuration. For the duration, *Detect 
+Magic* and similar effects register the entire sphere as one uniform aura of abjuration. 
+Whenever a spell or other magical effect would reveal the presence, location, school, or identity of another ongoing spell within the 
+sphere, it reveals only the ward''s abjuration aura. The ward masks spells of any level, including spells already in place and spells cast 
+after the ward takes effect. If a spell extends beyond the sphere, the ward masks only the portion inside it.
+A creature can target the ward itself with *Dispel Magic*.
 
 [Return to Top](#top)
 ' as contents_md;
