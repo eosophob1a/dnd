@@ -194,7 +194,7 @@ select
     '-' as "Aelin Helskar",
     '-' as "Gao Yao",
     '30' as "Kairo Janus",
-    '5' as "Augustus Valerius",
+    '-' as "Augustus Valerius",
     '5' as "Maestro",
     '-' as "Yuma";
 select
@@ -275,7 +275,7 @@ select
     '-' as "Gao Yao",
     '-' as "Kairo Janus",
     '-' as "Augustus Valerius",
-    '-' as "Maestro",
+    '5' as "Maestro",
     '-' as "Yuma";
 select
     '[Vesta](#vesta)' as "God",
