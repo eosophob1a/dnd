@@ -263,7 +263,7 @@ select
     '5' as "Yuma";
 select
     '[Trivia](#trivia)' as "God",
-    '5' as "Aelin Helskar",
+    '15' as "Aelin Helskar",
     '-' as "Gao Yao",
     '5' as "Kairo Janus",
     '15' as "Augustus Valerius",
